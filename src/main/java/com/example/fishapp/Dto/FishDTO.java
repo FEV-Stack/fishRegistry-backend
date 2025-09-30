@@ -21,14 +21,6 @@ public class FishDTO {
 
     public FishDTO() {}
 
-    public FishDTO(Long id, String name, String species, double length, double weight) {
-        this.id = id;
-        this.name = name;
-        this.species = species;
-        this.length = length;
-        this.weight = weight;
-    }
-
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
