@@ -5,18 +5,18 @@ import jakarta.validation.constraints.Positive;
 
 public class FishDTO {
 
-    private Long id; // optional for create, required for update
+    private Long id;
 
-    @NotBlank(message = "Name cannot be blank")
+    @NotBlank(message = "Navn må fylles ut")
     private String name;
 
-    @NotBlank(message = "Species cannot be blank")
+    @NotBlank(message = "Art må fylles ut")
     private String species;
 
-    @Positive(message = "Length must be positive")
+    @Positive(message = "Lengde må være et positivt tall")
     private double length;
 
-    @Positive(message = "Weight must be positive")
+    @Positive(message = "Vekt må være et positivt tall")
     private double weight;
 
     public FishDTO() {}
@@ -29,7 +29,6 @@ public class FishDTO {
         this.weight = weight;
     }
 
-    // Getters and setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
