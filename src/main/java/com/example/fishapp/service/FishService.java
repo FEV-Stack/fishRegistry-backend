@@ -2,11 +2,7 @@ package com.example.fishapp.service;
 
 import com.example.fishapp.model.Fish;
 import com.example.fishapp.repository.FishRepository;
-import jakarta.persistence.metamodel.SingularAttribute;
-import org.springframework.data.jpa.domain.AbstractPersistable;
 import org.springframework.stereotype.Service;
-
-import java.io.Serializable;
 import java.util.List;
 
 @Service
